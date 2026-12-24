@@ -1,0 +1,11 @@
+*.pdf
+!answers.pdf
+*.zip
+*.doc*
+/assets/pages/
+/sourcework/
+.env*
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
