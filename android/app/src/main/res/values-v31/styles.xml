@@ -1,0 +1,6 @@
+<resources>
+    <style name="Paper" parent="PaperBase">
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launcher_face</item>
+        <item name="android:windowSplashScreenBackground">#faf8f4</item>
+    </style>
+</resources>

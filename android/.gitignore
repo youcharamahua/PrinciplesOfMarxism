@@ -1,0 +1,11 @@
+/local/
+/out/
+/deps/
+/app/src/main/assets/asr/
+/app/src/main/assets/bank.js
+*.apk
+*.jks
+*.secret
+*.keystore
+/app/src/main/assets/mark.svg
+/app/src/main/assets/marx.webp

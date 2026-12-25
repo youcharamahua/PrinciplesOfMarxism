@@ -8,6 +8,7 @@
 
 <p align="center">
   <strong><a href="https://youcharamahua.github.io/PrinciplesOfMarxism/">在线学习 ↗</a></strong>　·　
+  <strong><a href="https://github.com/youcharamahua/PrinciplesOfMarxism/releases/download/android-v1.0.0/MayuanNotes-1.0.0.apk">下载安卓版 APK</a></strong>　·　
   <a href="https://youcharamahua.github.io/PrinciplesOfMarxism/#cards">记忆卡片</a>　·　
   <a href="https://youcharamahua.github.io/PrinciplesOfMarxism/#questions">课后思考题</a>　·　
   <a href="https://youcharamahua.github.io/PrinciplesOfMarxism/#exam">历年真题</a>　·　
@@ -16,6 +17,12 @@
 </p>
 
 [![马原手记首页，点击打开章节导览](docs/home.png)](https://youcharamahua.github.io/PrinciplesOfMarxism/)
+
+## Android 离线复习版
+
+[安装说明与应用源码](android/README.md)　·　[GitHub Releases](https://github.com/youcharamahua/PrinciplesOfMarxism/releases)
+
+安卓版提供 397 张复习卡、26 节讲义、离线语音背诵、逐字对照和随机抽考。可在「手记」中整理错题和备份记录。网页版与安卓版分别保存进度。
 
 ## 从一道题开始
 

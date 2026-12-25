@@ -1,0 +1,22 @@
+Offline speech recognition components in Mayuan Notes
+
+Vosk Android 0.3.75, Alpha Cephei Inc. and Vosk contributors
+https://repo.maven.apache.org/maven2/com/alphacephei/vosk-android/0.3.75/
+https://github.com/alphacep/vosk-api
+Apache License 2.0. See Apache-2.0.txt and Vosk.txt.
+
+Vosk Mandarin model vosk-model-small-cn-0.22, Alpha Cephei
+https://alphacephei.com/vosk/models
+https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip
+Apache License 2.0. The original files are under assets/asr.
+
+Java Native Access 5.18.1, JNA Development Team
+https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.18.1/
+https://github.com/java-native-access/jna
+Distributed here under the Apache License 2.0 option. See JNA.txt.
+libffi license and copyright notice are in Libffi.txt.
+
+Additional notices for components of Vosk
+Kaldi, https://github.com/kaldi-asr/kaldi (Kaldi.txt)
+OpenFst, https://github.com/alphacep/openfst (OpenFst.txt)
+OpenBLAS, https://github.com/OpenMathLib/OpenBLAS (OpenBLAS.txt)
