@@ -362,3 +362,6 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('hashchange',navigate);
 navigate();
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+ window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
+}
