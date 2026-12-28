@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'mayuan-shouji-';
-const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const CACHE_NAME = `${CACHE_PREFIX}v2`;
 const ASSETS = [
   './',
   './index.html',
@@ -47,12 +47,24 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === 'navigate') {
+    const scopePath = new URL('./', self.registration.scope).pathname;
+    const indexPath = new URL('./index.html', self.registration.scope).pathname;
+    if (url.pathname !== scopePath && url.pathname !== indexPath) return;
+
     event.respondWith(
       fetch(request)
-        .then(response => {
-          if (response.ok && response.type === 'basic') {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put('./index.html', copy));
+        .then(async response => {
+          const contentType = (response.headers.get('content-type') || '').toLowerCase();
+          if (
+            response.ok &&
+            response.type === 'basic' &&
+            !response.redirected &&
+            contentType.includes('text/html')
+          ) {
+            try {
+              const cache = await caches.open(CACHE_NAME);
+              await cache.put('./index.html', response.clone());
+            } catch {}
           }
           return response;
         })
